@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juxtaposition in Math</title>
+    <style>
+        :root { --primary: #10b981; --bg: #0f172a; --text: #f1f5f9; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: system-ui, sans-serif; background: var(--bg); color: var(--text); }
+        .container { max-width: 800px; margin: 0 auto; padding: 2rem; }
+        h1 { color: var(--primary); margin-bottom: 1rem; }
+        .example { background: #1e293b; padding: 1.5rem; border-radius: 8px; margin: 1rem 0; }
+        .ambiguous { color: #ef4444; }
+        .clear { color: #10b981; }
+        .quote { font-style: italic; border-left: 4px solid var(--primary); padding-left: 1rem; margin: 1rem 0; }
+        table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+        th, td { padding: 0.75rem; text-align: left; border-bottom: 1px solid #334155; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>➗ Juxtaposition in Mathematics</h1>
+        
+        <h2>What is Juxtaposition?</h2>
+        <div class="example">
+            <p><strong>ab</strong> means <strong>a × b</strong></p>
+            <p><strong>2x</strong> means <strong>2 × x</strong></p>
+            <p><strong>2(3)</strong> means <strong>2 × 3</strong></p>
+        </div>
+
+        <h2>The Problem</h2>
+        <div class="example">
+            <p class="ambiguous">Ambiguous: 8 ÷ 2(2+2)</p>
+            <p class="clear">Clear: 8 ÷ (2(2+2)) = 1</p>
+            <p class="clear">Clear: (8 ÷ 2)(2+2) = 16</p>
+        </div>
+
+        <div class="quote">
+            "I would never write such an expression!" — Every Mathematician Ever
+        </div>
+
+        <h2>Operations Precedence</h2>
+        <table>
+            <tr><th>Operation</th><th>Symbol</th><th>Precedence</th></tr>
+            <tr><td>Parentheses</td><td>( )</td><td>1st</td></tr>
+            <tr><td>Exponents</td><td>^</td><td>2nd</td></tr>
+            <tr><td>Multiplication</td><td>× · * juxtaposition</td><td>3rd (left→right)</td></tr>
+            <tr><td>Division</td><td>÷ / fraction</td><td>3rd (left→right)</td></tr>
+            <tr><td>Addition</td><td>+</td><td>4th</td></tr>
+            <tr><td>Subtraction</td><td>-</td><td>4th</td></tr>
+        </table>
+    </div>
+</body>
+</html>
